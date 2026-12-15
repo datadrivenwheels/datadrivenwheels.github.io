@@ -12,6 +12,10 @@
 # Newest first. Items known only to the year sit at the end of that year;
 # give them a real date to move them into place.
 
+- date: 2026-11-19
+  text: "The lab hosts Virginia Tech statistics graduate students for a tour of VTTI and the Smart Road. See photos from the visit."
+  url: "/events/2026-vtti-tour/"
+
 - date_text: "June 2026"
   text: "Boyu Jiang presents Perception Characteristics Distance, a measure of perception-system robustness, at CVPR 2026."
 

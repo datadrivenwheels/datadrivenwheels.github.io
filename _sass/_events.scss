@@ -1,0 +1,38 @@
+// Event pages (events/*.html) - text, photo gallery and flyer
+
+.event-page {
+  padding-top: 150px;
+
+  .event-when {
+    color: #861F41;
+    font-weight: 700;
+  }
+
+  .event-body {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    line-height: 1.7;
+  }
+
+  .event-gallery img {
+    width: 100%;
+    margin-bottom: 30px;
+    border-radius: 4px;
+  }
+
+  .event-flyer {
+    margin: 20px auto 30px;
+  }
+
+  .event-flyer img {
+    max-width: 520px;
+    width: 100%;
+    margin: 0 auto;
+    border: 1px solid #e0e0e0;
+  }
+
+  .event-back {
+    margin-top: 20px;
+  }
+}

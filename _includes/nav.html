@@ -1,13 +1,17 @@
 {%- comment -%}
 Fixed top navigation. Links come from site.nav in _config.yml.
+On a page other than the home page, "#section" links point back to the
+home page's sections.
 {%- endcomment -%}
+{%- assign home = "" -%}
+{%- if page.url != "/" and page.url != "/index.html" -%}{%- assign home = "/" | relative_url -%}{%- endif -%}
 <nav id="mainNav" class="navbar navbar-default navbar-fixed-top navbar-custom">
     <div class="container">
         <div class="navbar-header page-scroll">
             {%- if site.logo and site.logo != "" %}
             <img class="navbar-logo" src="{{ site.logo | relative_url }}" alt="{{ site.lab }}">
             {%- else %}
-            <a class="navbar-brand" href="#page-top">{{ site.short_name }}</a>
+            <a class="navbar-brand" href="{{ home }}#page-top">{{ site.short_name }}</a>
             {%- endif %}
         </div>
 
@@ -19,7 +23,7 @@ Fixed top navigation. Links come from site.nav in _config.yml.
                 </li>
                 {%- for item in site.nav %}
                 <li class="page-scroll">
-                    <a href="{{ item.url }}">{{ item.title }}</a>
+                    <a href="{% if item.url contains '#' %}{{ home }}{% endif %}{{ item.url }}">{{ item.title }}</a>
                 </li>
                 {%- endfor %}
             </ul>
