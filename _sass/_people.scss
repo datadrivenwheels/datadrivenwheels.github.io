@@ -89,3 +89,35 @@ $avatar-size: 180px;
 .people-group:first-child {
   margin-top: 0;
 }
+
+// Alumni list - past members without a photo, one compact entry each.
+.alumni-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 900px;
+  text-align: left;
+}
+
+.alumni {
+  margin-bottom: 1.1em;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.alumni-name {
+  font-weight: 700;
+}
+
+.alumni-thesis,
+.alumni-placement {
+  display: block;
+}
+
+.alumni-thesis {
+  font-style: italic;
+}
+
+.alumni-placement {
+  opacity: 0.85;
+}

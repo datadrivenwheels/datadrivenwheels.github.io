@@ -86,12 +86,39 @@ there are past members, so a lab with only current members reads as one grid.
         {%- endfor -%}
     </div>
     {%- if past and past != empty %}
+    {%- comment -%}
+    Past members with a photo get a card; the rest go in the Alumni list.
+    {%- endcomment -%}
+    {%- assign past_cards = 0 -%}
+    {%- assign alumni_count = 0 -%}
+    {%- for person in past -%}
+      {%- if person.img -%}{%- assign past_cards = past_cards | plus: 1 -%}{%- else -%}{%- assign alumni_count = alumni_count | plus: 1 -%}{%- endif -%}
+    {%- endfor -%}
+    {%- if past_cards > 0 %}
     <h3 class="people-group">Past Members</h3>
     <div class="row people-grid">
         {%- for person in past -%}
+        {%- if person.img -%}
         {% include person-card.html person=person %}
+        {%- endif -%}
         {%- endfor -%}
     </div>
+    {%- endif %}
+    {%- if alumni_count > 0 %}
+    <h3 class="people-group">Alumni</h3>
+    <ul class="alumni-list">
+        {%- for person in past -%}
+        {%- unless person.img %}
+        <li class="alumni">
+            <span class="alumni-name">{% if person.link %}<a href="{{ person.link }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</span>
+            {%- if person.degree or person.year %}<span class="alumni-degree">, {{ person.degree | append: " " | append: person.year | strip }}</span>{% endif %}
+            {%- if person.thesis %}<span class="alumni-thesis">{{ person.thesis }}</span>{% endif %}
+            {%- if person.placement %}<span class="alumni-placement">Now: {{ person.placement }}</span>{% endif %}
+        </li>
+        {%- endunless -%}
+        {%- endfor %}
+    </ul>
+    {%- endif %}
     {%- endif %}
 </div>
 {%- endcapture -%}

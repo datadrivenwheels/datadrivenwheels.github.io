@@ -9,30 +9,25 @@
 # The whole section disappears if this file is empty, so there is no empty
 # panel to look at before the first real item.
 #
-# Items without an exact day use date_text. Check them against your records.
+# Newest first. Items known only to the year sit at the end of that year;
+# give them a real date to move them into place.
 
-- date_text: "2026"
+- date_text: "June 2026"
+  text: "Boyu Jiang presents Perception Characteristics Distance, a measure of perception-system robustness, at CVPR 2026."
+
+- date_text: "April 2026"
   text: "Our paper on test case sampling for safety validation of automated driving systems is published in <em>Nature Communications</em>."
   url: "https://doi.org/10.1038/s41467-026-69675-8"
-
-- date_text: "2026"
-  text: "Boyu Jiang's paper on Perception Characteristics Distance, a measure of perception-system robustness, is accepted at CVPR 2026."
-
-- date_text: "2026"
-  text: "HalluGuard, on data-driven and reasoning-driven hallucinations in LLMs, is accepted at ICLR 2026."
 
 - date_text: "April 2026"
   text: "Virginia Tech News features the lab's research on testing autonomous vehicles."
   url: "https://news.vt.edu/articles/2026/04/vtti-research-ultimate-driver-test-autonomous-vehicles.html"
 
+- date_text: "April 2026"
+  text: "HalluGuard, on data-driven and reasoning-driven hallucinations in LLMs, is presented at ICLR 2026."
+
 - date: 2026-01-28
   text: "Feng Guo gives the talk \"AI-Driven Traffic Safety Research\" at the ORBIT Winter School in Real-World Data Analytics, Duke University."
-
-- date_text: "2025"
-  text: "Boyu Jiang wins the ASA Transportation Statistics Interest Group's Cliff Spiegelman Award for work on supervised contrastive variational autoencoders for crashes and near-crashes."
-
-- date_text: "2025"
-  text: "Three papers on vision-language models for safety-critical driving: a road-readiness benchmark for vision LLMs (KDD 2025), SynSHRP2 (ICCV 2025), and ScVLM (WACV 2025)."
 
 - date_text: "August 2025"
   text: "Feng Guo joins Google as a Visiting Faculty Researcher."
@@ -42,6 +37,12 @@
 
 - date_text: "January 2025"
   text: "The lab begins a five-year NHTSA project, with NORC, on statistical analysis for motor vehicle crash insights."
+
+- date_text: "2025"
+  text: "Boyu Jiang wins the ASA Transportation Statistics Interest Group's Cliff Spiegelman Award for work on supervised contrastive variational autoencoders for crashes and near-crashes."
+
+- date_text: "2025"
+  text: "Three papers on vision-language models for safety-critical driving: a road-readiness benchmark for vision LLMs (KDD 2025), SynSHRP2 (ICCV 2025), and ScVLM (WACV 2025)."
 
 - date_text: "2024"
   text: "Liang Shi wins the Cliff Spiegelman Award for DuST, a Dual Swin Transformer for video and time-series data, also presented at CVPR 2024."

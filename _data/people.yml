@@ -15,7 +15,7 @@ current:
     link: "https://www.stat.vt.edu/people/stat-faculty/guo-feng.html"
 
   - name: "Liang Shi"
-    title: "CV and ML researcher"
+    title: "Research Associate"
     img: "img/people/liang.jpeg"
     link: "https://www.vtti.vt.edu/staffdir/bio.php?&pn=15189"
 
@@ -24,14 +24,94 @@ current:
     img: "img/people/Han_Shu.jpg"
     link: "https://www.vtti.vt.edu/staffdir/bio.php?&pn=120117"
 
+  - name: "Youhui Ye"
+    title: "Postdoc Researcher"
+    img: "img/people/youhui.jpg"
+
+  - name: "David Edward"
+    title: "Research Associate"
+    img: "img/people/david_edward.jpg"
+
+  - name: "Lanxin Xiang"
+    title: "Graduate Research Assistant"
+    img: "img/people/lanxin_xiang.jpg"
+
+# Past members. Two kinds, both under `past`:
+#   - With an `img`: shown as a photo card, like current members.
+#   - Without an `img`: shown in the Alumni list as
+#       name, degree and year, dissertation title, placement.
+#     Fields: name, degree, year, thesis, placement, link (all but name
+#     optional; link makes the name clickable).
+# Alumni are listed in file order; keep newest first.
+past:
+  - name: "Boyu Jiang"
+    title: "Ph.D. 2026, now at TORC"
+    img: "img/people/boyu_jiang.jpg"
+
   - name: "Zhenyuan Yuan"
     title: "Research Associate"
     img: "img/people/Yuan_Zhenyuan.jpg"
     link: "https://www.vtti.vt.edu/staffdir/bio.php?&pn=252114"
 
-# Past members need only a name and a photo. Drop the photo in img/people/
-# first - a missing file renders as a broken image rather than failing the
-# build. Add a `link` too if you want the photo to link somewhere.
-past:
-  - name: "Jane Doe"
-    img: "img/people/youhui.jpg"
+  # Ph.D. alumni ---------------------------------------------------------------
+
+  - name: "Liang Shi"
+    degree: "Ph.D."
+    year: 2024
+    thesis: "Enhanced Feature Representation in Multi-Modal Learning for Driving Safety Assessment"
+    placement: "Virginia Tech Transportation Institute"
+
+  - name: "Chen Qian"
+    degree: "Ph.D."
+    year: 2024
+    thesis: "Statistical Learning for Cyber Physical System"
+    placement: "Dalian University of Technology"
+
+  - name: "Jess Xu"
+    degree: "Ph.D."
+    year: 2024
+    thesis: "Statistical Learning for Sequential Unstructured Data"
+    placement: "Dalian University of Technology"
+
+  - name: "Danni Lu"
+    degree: "Ph.D."
+    year: 2021
+    thesis: "Representation Learning Based Causal Inference in Observational Studies"
+    placement: "Uber"
+
+  - name: "Maggie Mao"
+    degree: "Ph.D."
+    year: 2019
+    thesis: "Optimal Driver Risk Modeling"
+    placement: "SAMSI; eBay"
+
+  - name: "Yi Liu"
+    degree: "Ph.D."
+    year: 2018
+    thesis: "Time-Varying Coefficient Models for Recurrent Events"
+    placement: "Citi Bank"
+
+  - name: "Chen Chen"
+    degree: "Ph.D."
+    year: 2015
+    thesis: "Evaluating Time-varying Effect in Single-type and Multi-type Semi-parametric Recurrent Event Models"
+    placement: "CSAA Insurance; Facebook"
+
+  - name: "Qing Li"
+    degree: "Ph.D."
+    year: 2015
+    thesis: "Recurrent-Event Models for Change-Points Detection"
+    placement: "Associate Professor (tenured), Industrial and Manufacturing Systems Engineering, Iowa State University"
+    link: "https://www.engineering.iastate.edu/people/profile/qlijane"
+
+  - name: "Youjia Fang"
+    degree: "Ph.D."
+    year: 2014
+    thesis: "Modeling Driving Risk Using Naturalistic Driving Study Data"
+    placement: "Virginia Tech Transportation Institute (2014–2019); Facebook"
+
+  - name: "Dengfeng Zhang"
+    degree: "Ph.D."
+    year: 2014
+    thesis: "Latent Class Model in Transportation Study"
+    placement: "Citi Bank (2014–2017); Jingdong Finance (2017–)"
