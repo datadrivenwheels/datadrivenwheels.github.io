@@ -1,16 +1,19 @@
 # Site metadata --------------------------------------------------------------
-title: Intelligent Transportation Lab
-institution: Virginia Tech Transportation Institute
-lab: Intelligent Transportation Lab
+title: Advanced Statistics and Analytics Lab (ASAL)
+lab: Advanced Statistics and Analytics Lab (ASAL)
+lab_name: Advanced Statistics and Analytics Lab
+short_name: ASAL
 description: >-
-  The Intelligent Transportation Lab at the Virginia Tech Transportation
-  Institute studies driving risk and traffic safety using high-resolution
+  The Advanced Statistics and Analytics Lab (ASAL) studies driving risk and
+  traffic safety using statistics, machine learning, and high-resolution
   naturalistic driving data.
-author: Intelligent Transportation Lab
+author: Advanced Statistics and Analytics Lab
 lang: en
-copyright_year: 2022
+copyright_year: 2026
 
-logo: /img/vtti-white_small.png
+# Optional image in the top-left of the nav bar. Leave empty to show
+# short_name as text instead.
+logo:
 hero_image: /img/profile.png
 
 contact:

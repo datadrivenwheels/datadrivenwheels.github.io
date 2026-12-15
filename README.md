@@ -1,7 +1,6 @@
-# Intelligent Transportation Lab
+# Advanced Statistics and Analytics Lab (ASAL)
 
-Website for the Intelligent Transportation Lab at the Virginia Tech
-Transportation Institute — <https://datadrivenwheels.github.io>.
+Website for the Advanced Statistics and Analytics Lab (ASAL) — <https://datadrivenwheels.github.io>.
 
 A [Jekyll](https://jekyllrb.com/) site built and deployed automatically by
 GitHub Pages on every push to `main`. There is no build step to run yourself.

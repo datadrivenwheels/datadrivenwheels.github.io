@@ -4,7 +4,11 @@ Fixed top navigation. Links come from site.nav in _config.yml.
 <nav id="mainNav" class="navbar navbar-default navbar-fixed-top navbar-custom">
     <div class="container">
         <div class="navbar-header page-scroll">
-            <img class="navbar-logo" src="{{ site.logo | relative_url }}" alt="{{ site.institution }}">
+            {%- if site.logo and site.logo != "" %}
+            <img class="navbar-logo" src="{{ site.logo | relative_url }}" alt="{{ site.lab }}">
+            {%- else %}
+            <a class="navbar-brand" href="#page-top">{{ site.short_name }}</a>
+            {%- endif %}
         </div>
 
         <!-- Collect the nav links, forms, and other content for toggling -->

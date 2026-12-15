@@ -17,32 +17,146 @@
 #   url       Used only when there is no doi
 #
 # ---------------------------------------------------------------------------
-# TODO: these are placeholders so you can see the APA rendering. Replace them
-# with real entries — delete any field that does not apply.
+# Selected from the CV for impact: top-venue ML/AI papers, flagship journals
+# (Nature Communications, PNAS, NEJM, JAMA Pediatrics), and the lab's most
+# cited naturalistic-driving work.
 # ---------------------------------------------------------------------------
 
 - type: article
-  author: "Placeholder, Aaron B. and Second, Carol D. and Third, Evan F."
-  title: "Replace this with a real journal article title"
-  journal: "Journal Name Here"
-  volume: "42"
-  number: "3"
-  pages: "101--118"
+  author: "Qian, C. and Xu, J. and Xing, X. and Guo, F."
+  title: "Test case sampling optimization for safety validation of automated driving systems"
+  journal: "Nature Communications"
+  volume: "17"
+  pages: "3114"
   year: 2026
-  doi: "10.0000/placeholder.2026.001"
+  doi: "10.1038/s41467-026-69675-8"
 
 - type: inproceedings
-  author: "Placeholder, Aaron B. and Second, Carol D."
-  title: "Replace this with a real conference paper title"
-  booktitle: "Proceedings of the Conference Name Here"
-  pages: "1--9"
-  year: 2025
-  url: "https://example.org/placeholder-conference-paper"
+  author: "Jiang, B. and Shi, L. and Lin, Z. and Xiang, L. and Stowe, L. and Guo, F."
+  title: "Perception Characteristics Distance: Measuring stability and robustness of perception system in dynamic conditions under a certain decision rule"
+  booktitle: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  year: 2026
+
+- type: inproceedings
+  author: "Zeng, X. and Lin, J. and Yan, Y. and Guo, F. and Shi, L. and Wu, J. and Zhou, D."
+  title: "HalluGuard: Demystifying data-driven and reasoning-driven hallucinations in LLMs"
+  booktitle: "Proceedings of the International Conference on Learning Representations (ICLR)"
+  year: 2026
 
 - type: article
-  author: "Placeholder, Aaron B."
-  title: "A single-author example, to show the {APA} author rules"
-  journal: "Another Journal Name"
-  volume: "7"
-  pages: "55--72"
+  author: "Qian, C. and Xu, J. and Guo, F."
+  title: "A stochastic jump-process driving dynamic model with application to traffic safety"
+  journal: "Transportation Research Part B: Methodological"
+  volume: "211"
+  pages: "103518"
+  year: 2026
+  doi: "10.1016/j.trb.2026.103518"
+
+- type: inproceedings
+  author: "Zeng, T. and Wu, L. and Shi, L. and Zhou, D. and Guo, F."
+  title: "Are vision LLMs road-ready? A comprehensive benchmark for safety-critical driving video understanding"
+  booktitle: "Proceedings of the ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
+  year: 2025
+
+- type: inproceedings
+  author: "Shi, L. and Jiang, B. and Yuan, Z. and Perez, M. A. and Guo, F."
+  title: "{SynSHRP2}: A synthetic multimodal benchmark for driving safety-critical events derived from real-world driving data"
+  booktitle: "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)"
+  pages: "4586--4596"
+  year: 2025
+
+- type: inproceedings
+  author: "Shi, L. and Jiang, B. and Zeng, T. and Guo, F."
+  title: "{ScVLM}: Enhancing vision-language models for safety-critical event understanding"
+  booktitle: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
+  pages: "1061--1071"
+  year: 2025
+
+- type: inproceedings
+  author: "Shi, L. and Chen, Y. and Liu, M. and Guo, F."
+  title: "{DuST}: Dual Swin Transformer for video and time-series multimodal modeling"
+  booktitle: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
   year: 2024
+
+- type: article
+  author: "Shi, L. and Guo, F."
+  title: "Two-stream video-based deep learning model for crashes and near-crashes"
+  journal: "Transportation Research Part C: Emerging Technologies"
+  volume: "166"
+  pages: "104794"
+  year: 2024
+  doi: "10.1016/j.trc.2024.104794"
+
+- type: article
+  author: "Liu, L. and Racz, D. and Vaillancourt, K. and Michelman, J. and Barnes, M. and Mellem, S. and Eastham, P. and Green, B. and Armstrong, C. and Bal, R. and O'Banion, S. and Guo, F."
+  title: "Smartphone-based hard-braking event detection at scale for road safety services"
+  journal: "Transportation Research Part C: Emerging Technologies"
+  volume: "146"
+  pages: "103949"
+  year: 2023
+  doi: "10.1016/j.trc.2022.103949"
+
+- type: article
+  author: "Shi, L. and Qian, C. and Guo, F."
+  title: "Real-time driving risk assessment using deep learning with {XGBoost}"
+  journal: "Accident Analysis & Prevention"
+  volume: "178"
+  pages: "106836"
+  year: 2022
+  doi: "10.1016/j.aap.2022.106836"
+
+- type: inproceedings
+  author: "Lu, D. and Tao, C. and Chen, J. and Li, F. and Guo, F. and Carin, L."
+  title: "Reconsidering generative objectives for counterfactual reasoning"
+  booktitle: "Advances in Neural Information Processing Systems (NeurIPS)"
+  year: 2020
+
+- type: article
+  author: "Guo, F."
+  title: "Statistical methods for naturalistic driving studies"
+  journal: "Annual Review of Statistics and Its Application"
+  volume: "6"
+  number: "1"
+  pages: "309--328"
+  year: 2019
+  doi: "10.1146/annurev-statistics-030718-105153"
+
+- type: article
+  author: "Dingus, T. A. and Guo, F. and Lee, S. and Antin, J. F. and Perez, M. and Buchanan-King, M. and Hankey, J."
+  title: "Driver crash risk factors and prevalence evaluation using naturalistic driving data"
+  journal: "Proceedings of the National Academy of Sciences"
+  volume: "113"
+  number: "10"
+  pages: "2636--2641"
+  year: 2016
+  doi: "10.1073/pnas.1513271113"
+
+- type: article
+  author: "Guo, F. and Klauer, S. G. and Fang, Y. and Hankey, J. M. and Antin, J. F. and Perez, M. A. and Lee, S. E. and Dingus, T. A."
+  title: "The effects of age on crash risk associated with driver distraction"
+  journal: "International Journal of Epidemiology"
+  volume: "46"
+  number: "1"
+  pages: "258--265"
+  year: 2016
+  doi: "10.1093/ije/dyw234"
+
+- type: article
+  author: "Klauer, S. G. and Guo, F. and Simons-Morton, B. G. and Ouimet, M. C. and Lee, S. E. and Dingus, T. A."
+  title: "Distracted driving and risk of road crashes among novice and experienced drivers"
+  journal: "New England Journal of Medicine"
+  volume: "370"
+  number: "1"
+  pages: "54--59"
+  year: 2014
+  doi: "10.1056/NEJMsa1204142"
+
+- type: article
+  author: "Ouimet, M. C. and Brown, T. G. and Guo, F. and Klauer, S. G. and Simons-Morton, B. G. and Fang, Y. and Lee, S. E. and Gianoulakis, C. and Dingus, T. A."
+  title: "Higher crash and near-crash rates in teenaged drivers with lower cortisol response: An 18-month longitudinal, naturalistic study"
+  journal: "JAMA Pediatrics"
+  volume: "168"
+  number: "6"
+  pages: "517--522"
+  year: 2014
+  doi: "10.1001/jamapediatrics.2013.5387"

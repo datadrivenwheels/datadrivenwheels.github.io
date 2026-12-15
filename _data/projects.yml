@@ -9,128 +9,99 @@
 #   details     List of {label, value, url}; `url` is optional
 #   placeholder true marks unfinished boilerplate — see TODO notes below
 
-- title: "Real-Time Driving Risk Assessment using Deep Learning with XGBoost"
+- title: "Real-Time Driving Risk Assessment with Deep Learning"
   thumb: "img/projects/project1.png"
   description: >-
-    Traffic crashes typically occur in a few seconds and real-time prediction
-    can significantly benefit traffic safety management and the development of
-    safety countermeasures. This paper presents a novel deep learning model for
-    crash identification based on high-frequency, high-resolution continuous
-    driving data. A <a href="https://utc-deep-prediction.cloud.vtti.vt.edu/">web-base
-    app</a> is built to issue the model's performance.
+    Traffic crashes unfold in a few seconds, so predicting them in real time
+    can directly support safety management and countermeasure design. We built
+    a deep learning model, combined with XGBoost, that identifies crashes and
+    near-crashes from high-frequency, high-resolution continuous driving data.
+    A <a href="https://utc-deep-prediction.cloud.vtti.vt.edu/">web-based
+    app</a> demonstrates the model's performance.
   details:
-    - label: "Related Paper"
-      value: "link"
-      url: "http://startbootstrap.com"
-    - label: "Date"
-      value: "April 2022"
+    - label: "Paper"
+      value: "Accident Analysis & Prevention (2022)"
+      url: "https://doi.org/10.1016/j.aap.2022.106836"
+    - label: "Follow-up"
+      value: "Transportation Research Part C (2024)"
+      url: "https://doi.org/10.1016/j.trc.2024.104794"
 
-# ---------------------------------------------------------------------------
-# TODO: the five entries below are still Start Bootstrap template boilerplate.
-# Replace title/description/details with real project details (and swap `image`
-# for a real figure) as each one is written up, then drop `placeholder: true`.
-# ---------------------------------------------------------------------------
-
-- title: "Project Title"
-  placeholder: true
-  thumb: "img/projects/project2.png"
-  image: "img/portfolio/cake.png"
-  description: &boilerplate >-
-    Use this area of the page to describe your project. The icon above is part
-    of a free icon set by <a href="https://sellfy.com/p/8Q9P/jV3VZ/">Flat
-    Icons</a>. On their website, you can download their free set with 16 icons,
-    or you can purchase the entire set with 146 icons for only $12!
-  details: &boilerplate_details
-    - label: "Client"
-      value: "Yourname"
-      url: "http://startbootstrap.com"
-    - label: "Date"
-      value: "April 2014"
-      url: "http://startbootstrap.com"
-    - label: "Service"
-      value: "Web Development"
-      url: "http://startbootstrap.com"
-
-- title: "Project Title"
-  placeholder: true
-  thumb: "img/projects/project3.png"
-  image: "img/portfolio/circus.png"
-  description: *boilerplate
-  details: *boilerplate_details
-
-- title: "Project Title"
-  placeholder: true
-  thumb: "img/projects/project4.jpg"
-  image: "img/portfolio/game.png"
-  description: *boilerplate
-  details: *boilerplate_details
-
-- title: "Project Title"
-  placeholder: true
-  thumb: "img/projects/project5.jpg"
-  image: "img/portfolio/safe.png"
-  description: *boilerplate
-  details: *boilerplate_details
-
-- title: "Project Title"
-  placeholder: true
+- title: "Safety Validation of Automated Driving Systems"
   thumb: "img/projects/project6.jpg"
-  image: "img/portfolio/submarine.png"
-  description: *boilerplate
-  details: *boilerplate_details
+  description: >-
+    How do you prove an automated vehicle is safe when serious crashes are
+    rare? We develop statistical methods to choose and weight test scenarios so
+    that simulation and track testing give unbiased, efficient estimates of
+    real-world risk. This work builds on NHTSA-sponsored research on testable
+    cases and scenarios for Level 3 to Level 5 automated driving systems.
+  details:
+    - label: "Paper"
+      value: "Nature Communications (2026)"
+      url: "https://doi.org/10.1038/s41467-026-69675-8"
+    - label: "In the news"
+      value: "VT News, April 2026"
+      url: "https://news.vt.edu/articles/2026/04/vtti-research-ultimate-driver-test-autonomous-vehicles.html"
 
-- title: "Placeholder project 7 - replace with a real title"
-  placeholder: true
-  thumb: "img/projects/project1.png"
-  image: "img/portfolio/cabin.png"
-  description: *boilerplate
-  details: *boilerplate_details
-
-- title: "Placeholder project 8 - replace with a real title"
-  placeholder: true
-  thumb: "img/projects/project2.png"
-  image: "img/portfolio/cake.png"
-  description: *boilerplate
-  details: *boilerplate_details
-
-- title: "Placeholder project 9 - replace with a real title"
-  placeholder: true
-  thumb: "img/projects/project3.png"
-  image: "img/portfolio/circus.png"
-  description: *boilerplate
-  details: *boilerplate_details
-
-- title: "Placeholder project 10 - replace with a real title"
-  placeholder: true
+- title: "Vision-Language Models for Safety-Critical Driving Events"
   thumb: "img/projects/project4.jpg"
-  image: "img/portfolio/game.png"
-  description: *boilerplate
-  details: *boilerplate_details
+  description: >-
+    Large vision-language models can describe driving video, but are they
+    reliable on the rare, high-stakes moments that matter for safety? We
+    build benchmarks and models for understanding crashes and near-crashes in
+    real-world driving video, including ScVLM, the SynSHRP2 synthetic
+    multimodal benchmark, and a comprehensive road-readiness benchmark for
+    vision LLMs.
+  details:
+    - label: "Papers"
+      value: "KDD 2025, ICCV 2025, WACV 2025"
+    - label: "Earlier work"
+      value: "DuST, CVPR 2024"
 
-- title: "Placeholder project 11 - replace with a real title"
-  placeholder: true
+- title: "Distracted Driving and Crash Risk"
+  thumb: "img/projects/project3.png"
+  description: >-
+    Using naturalistic driving data, where instrumented vehicles record
+    everyday driving, we quantify how distraction, age and experience change
+    crash risk. Our New England Journal of Medicine study of novice drivers
+    was covered by more than 70 news organizations and ranked among the
+    100 most-discussed studies of 2014 by Altmetric, and our PNAS paper
+    estimated the prevalence and risk of major crash factors.
+  details:
+    - label: "NEJM"
+      value: "2014"
+      url: "https://doi.org/10.1056/NEJMsa1204142"
+    - label: "PNAS"
+      value: "2016"
+      url: "https://doi.org/10.1073/pnas.1513271113"
+    - label: "Int. J. Epidemiology"
+      value: "2016"
+      url: "https://doi.org/10.1093/ije/dyw234"
+
+- title: "Hard-Braking Detection at Scale with Smartphones"
   thumb: "img/projects/project5.jpg"
-  image: "img/portfolio/safe.png"
-  description: *boilerplate
-  details: *boilerplate_details
+  description: >-
+    In collaboration with Google, we developed and validated methods for
+    detecting hard-braking events from smartphone sensors at scale, turning
+    everyday navigation data into a network-wide signal of road safety risk.
+  details:
+    - label: "Paper"
+      value: "Transportation Research Part C (2023)"
+      url: "https://doi.org/10.1016/j.trc.2022.103949"
+    - label: "In the news"
+      value: "VT News, August 2021"
+      url: "https://news.vt.edu/articles/2021/08/research-vtti-hard-breaking-driving.html"
 
-- title: "Placeholder project 12 - replace with a real title"
-  placeholder: true
-  thumb: "img/projects/project6.jpg"
-  image: "img/portfolio/submarine.png"
-  description: *boilerplate
-  details: *boilerplate_details
-
-- title: "Placeholder project 13 - replace with a real title"
-  placeholder: true
-  thumb: "img/portfolio/cabin.png"
-  image: "img/portfolio/cabin.png"
-  description: *boilerplate
-  details: *boilerplate_details
-
-- title: "Placeholder project 14 - replace with a real title"
-  placeholder: true
-  thumb: "img/portfolio/cake.png"
-  image: "img/portfolio/cake.png"
-  description: *boilerplate
-  details: *boilerplate_details
+- title: "Commercial Truck Driver Safety"
+  thumb: "img/projects/project2.png"
+  description: >-
+    With FMCSA, NHTSA and NIOSH, we study how sleep, fatigue, work hours,
+    compensation and onboard safety systems affect commercial truck driver
+    safety, using Bayesian recurrent event models for repeated safety-critical
+    events. Dr. Guo also served on National Academies committees on driver
+    fatigue and on driver compensation and safety.
+  details:
+    - label: "Paper"
+      value: "Statistics in Medicine (2019)"
+    - label: "Paper"
+      value: "Statistics in Medicine (2022)"
+      url: "https://doi.org/10.1002/sim.9528"

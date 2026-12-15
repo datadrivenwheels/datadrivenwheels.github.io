@@ -9,45 +9,42 @@
 # The whole section disappears if this file is empty, so there is no empty
 # panel to look at before the first real item.
 #
-# ---------------------------------------------------------------------------
-# TODO: placeholders so the board is visible and scrollable. Replace them with
-# real lab news - paper acceptances, awards, new members, talks.
-# ---------------------------------------------------------------------------
+# Items without an exact day use date_text. Check them against your records.
 
-- date: 2026-08-01
-  text: "Placeholder - replace with real news. This one has a <a href=\"https://www.vtti.vt.edu/\">link inside the text</a>."
+- date_text: "2026"
+  text: "Our paper on test case sampling for safety validation of automated driving systems is published in <em>Nature Communications</em>."
+  url: "https://doi.org/10.1038/s41467-026-69675-8"
 
-- date: 2026-07-18
-  text: "Placeholder - a longer item, to check how the board handles an entry that wraps onto two or three lines inside the scrolling panel."
+- date_text: "2026"
+  text: "Boyu Jiang's paper on Perception Characteristics Distance, a measure of perception-system robustness, is accepted at CVPR 2026."
 
-- date: 2026-06-15
-  text: "Placeholder - a paper acceptance or award would go here."
-  url: "https://example.org/placeholder"
+- date_text: "2026"
+  text: "HalluGuard, on data-driven and reasoning-driven hallucinations in LLMs, is accepted at ICLR 2026."
 
-- date: 2026-05-30
-  text: "Placeholder - a dataset or code release."
+- date_text: "April 2026"
+  text: "Virginia Tech News features the lab's research on testing autonomous vehicles."
+  url: "https://news.vt.edu/articles/2026/04/vtti-research-ultimate-driver-test-autonomous-vehicles.html"
 
-- date: 2026-04-02
-  text: "Placeholder - a new lab member joining, or a student defending."
+- date: 2026-01-28
+  text: "Feng Guo gives the talk \"AI-Driven Traffic Safety Research\" at the ORBIT Winter School in Real-World Data Analytics, Duke University."
 
-- date: 2026-03-11
-  text: "Placeholder - a grant or contract award."
+- date_text: "2025"
+  text: "Boyu Jiang wins the ASA Transportation Statistics Interest Group's Cliff Spiegelman Award for work on supervised contrastive variational autoencoders for crashes and near-crashes."
 
-- date: 2026-02-20
-  text: "Placeholder - a conference talk or invited seminar."
-  url: "https://example.org/placeholder-talk"
+- date_text: "2025"
+  text: "Three papers on vision-language models for safety-critical driving: a road-readiness benchmark for vision LLMs (KDD 2025), SynSHRP2 (ICCV 2025), and ScVLM (WACV 2025)."
 
-- date: 2026-01-09
-  text: "Placeholder - a media mention or press release."
+- date_text: "August 2025"
+  text: "Feng Guo joins Google as a Visiting Faculty Researcher."
 
-- date: 2025-12-05
-  text: "Placeholder - a workshop the lab organised or attended."
+- date: 2025-05-28
+  text: "Invited talk on AI with high-fidelity, multimodal safety-critical driving data at the TRB Conference on Data and AI for Transportation Advancement, Seattle."
 
-- date: 2025-11-14
-  text: "Placeholder - a student award or fellowship."
+- date_text: "January 2025"
+  text: "The lab begins a five-year NHTSA project, with NORC, on statistical analysis for motor vehicle crash insights."
 
-- date: 2025-10-01
-  text: "Placeholder - a collaboration or visiting researcher."
+- date_text: "2024"
+  text: "Liang Shi wins the Cliff Spiegelman Award for DuST, a Dual Swin Transformer for video and time-series data, also presented at CVPR 2024."
 
-- date_text: "Fall 2025"
-  text: "Placeholder - shows date_text, for when an exact day does not apply."
+- date_text: "2024"
+  text: "Feng Guo becomes Editor of <em>Statistics and Public Policy</em>."
