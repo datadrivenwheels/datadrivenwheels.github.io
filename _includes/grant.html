@@ -1,0 +1,10 @@
+{%- comment -%}One grant from _data/grants.yml.{%- endcomment -%}
+<li class="grant">
+    <span class="grant-title">{{ include.grant.title }}</span>
+    <span class="grant-meta">
+        {{- include.grant.sponsor -}}
+        {%- if include.grant.role and include.grant.role != "" %} &middot; {{ include.grant.role }}{% endif -%}
+        {%- if include.grant.years and include.grant.years != "" %} &middot; {{ include.grant.years }}{% endif -%}
+        {%- if site.show_grant_amounts and include.grant.amount %} &middot; {{ include.grant.amount }}{% endif -%}
+    </span>
+</li>

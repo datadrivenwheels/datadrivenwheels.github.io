@@ -1,0 +1,101 @@
+# Research grants shown in the Grants section.
+# Add an `amount:` line to a grant and set show_grant_amounts: true in
+# _config.yml to display budgets (hidden by default).
+# Industry sponsors that are confidential are listed as "Industry sponsor".
+
+ongoing:
+  - title: "Statistical Analysis for Motor Vehicle Crash Insights"
+    sponsor: "National Highway Traffic Safety Administration (subcontract via NORC)"
+    role: "PI (Virginia Tech)"
+    years: "2025-2030"
+
+  - title: "Driver Attention and Readiness for Take-over"
+    sponsor: "General Motors"
+    role: "PI"
+    years: "2026-2027"
+
+  - title: "Driver Attention and Readiness for Take-over"
+    sponsor: "National Surface Transportation Safety Center for Excellence"
+    role: "PI"
+    years: "2026-2027"
+
+  - title: "Exploration of Eye Glance Metrics Associated with Crash Risk and Distraction State Detection"
+    sponsor: "National Highway Traffic Safety Administration"
+    role: "Co-PI"
+    years: "2024-2026"
+
+  - title: "Distraction Hotspot Evaluation using Mobile Telematics Data"
+    sponsor: "National Surface Transportation Safety Center for Excellence"
+    role: "PI"
+    years: "2026"
+
+  - title: "TraffiCLIP: A Traffic-Specific Vision-Language Model"
+    sponsor: "National Surface Transportation Safety Center for Excellence"
+    role: "PI"
+    years: ""
+
+past:
+  - title: "Driver Status Risk Assessment using Naturalistic Driving Study Data"
+    sponsor: "Industry sponsor"
+    role: "PI"
+    years: "2022-2026"
+
+  - title: "Evaluating Alcohol-Impaired Driving"
+    sponsor: "Industry sponsor"
+    role: "PI"
+    years: "2023-2026"
+
+  - title: "Synthesis of Artificial Intelligence Training and Validation Methods"
+    sponsor: "National Highway Traffic Safety Administration"
+    role: "PI"
+    years: "2023-2024"
+
+  - title: "Introductory Research into Artificial Intelligence Uses in ADAS and ADS Technologies"
+    sponsor: "National Highway Traffic Safety Administration"
+    role: "PI"
+    years: "2021-2023"
+
+  - title: "Refining Testable Cases and Scenarios for Evaluating Level 3 through Level 5 Automated Driving System Concepts"
+    sponsor: "National Highway Traffic Safety Administration"
+    role: "PI"
+    years: "2020-2021"
+
+  - title: "ADAS Crash Safety Analysis via Onboard Monitoring Systems"
+    sponsor: "Federal Motor Carrier Safety Administration"
+    role: "Co-PI"
+    years: "2020-2023"
+
+  - title: "Truck Driver Crash Risk Analysis II"
+    sponsor: "Federal Motor Carrier Safety Administration"
+    role: "Co-PI"
+    years: "2018-2022"
+
+  - title: "An Integrated Approach to Establish the Scientific Foundation for Driving among Adolescents with Autism"
+    sponsor: "National Institutes of Health (subcontract via Children's Hospital of Philadelphia)"
+    role: "Co-PI"
+    years: "2019-2023"
+
+  - title: "Outcomes of Variability in Teen Driving Experience and Exposure: Evidence from the Naturalistic Driving Study"
+    sponsor: "National Academy of Sciences"
+    role: "Co-PI"
+    years: "2022-2024"
+
+  - title: "North American Fatigue Management Program Effectiveness in Reducing Commercial Truck Driver Fatigue"
+    sponsor: "National Institute for Occupational Safety and Health"
+    role: "Co-PI"
+    years: "2018-2021"
+
+  - title: "Leveraging Connected Car Data to Improve Safety Analytics: Network-Level Safety and Speeding Assessment"
+    sponsor: "Virginia Transportation Research Council"
+    role: "PI"
+    years: "2023-2025"
+
+  - title: "Shanghai Naturalistic Driving Study"
+    sponsor: "Tongji University; National Surface Transportation Safety Center for Excellence"
+    role: "PI"
+    years: "2012-2019"
+
+  - title: "Commercial Driver Individual Differences Study"
+    sponsor: "Federal Motor Carrier Safety Administration"
+    role: "Co-PI"
+    years: "2010-2015"

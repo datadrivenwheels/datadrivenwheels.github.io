@@ -15,6 +15,8 @@ copyright_year: 2026
 # short_name as text instead.
 logo:
 hero_image: /img/hero-vtti.jpg
+# Set to true to show dollar amounts in the Grants section.
+show_grant_amounts: false
 
 contact:
   name: Feng Guo
@@ -29,10 +31,12 @@ projects_per_page: 6
 nav:
   - title: News
     url: "#news"
-  - title: Research
-    url: "#portfolio"
   - title: People
     url: "#about"
+  - title: Research
+    url: "#portfolio"
+  - title: Grants
+    url: "#grants"
   - title: Publications
     url: "#publications"
 

@@ -1,0 +1,46 @@
+// Grants - two short lists (ongoing, selected past)
+
+#grants {
+  .grants {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: left;
+  }
+
+  .grants-group {
+    font-size: 1.3em;
+    margin: 10px 0 15px;
+  }
+
+  .grants-group--past {
+    margin-top: 40px;
+  }
+
+  .grant-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .grant {
+    padding: 12px 0;
+    border-bottom: 1px solid #ebebeb;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .grant:last-child {
+    border-bottom: none;
+  }
+
+  .grant-title {
+    display: block;
+    font-weight: 700;
+  }
+
+  .grant-meta {
+    display: block;
+    color: #666;
+    font-size: 15px;
+  }
+}
