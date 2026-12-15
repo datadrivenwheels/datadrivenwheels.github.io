@@ -1,54 +1,43 @@
-// Page header - hero image and intro text
+// Page header - full-width photo banner with a maroon overlay.
+// The photo and overlay are set inline in _includes/header.html so the
+// image path respects baseurl.
 
 header {
   text-align: center;
-  background: #861F41;
+  background-color: #861F41;
+  background-size: cover;
+  background-position: center 60%;
   color: white;
 }
 header .container {
-  padding-top: 80px;
-  padding-bottom: 30px;
+  padding-top: 110px;
+  padding-bottom: 60px;
 }
-header img {
-  display: block;
-  margin: 0 auto 15px;
-}
-
-// Render the hero at a fixed 140x140 (180x180 on wider screens) rather than letting it fill the container.
-// .img-responsive only caps width (max-width: 100%), so a high-resolution
-// source rendered at 1140px wide. Selector is header img.img-responsive so it
-// outranks .img-responsive's own height: auto; aspect-ratio keeps it square
-// even if the source is not, and object-fit crops instead of squashing.
-header img.img-responsive {
-  width: 140px;
-  max-width: 100%;
-  aspect-ratio: 1;
-  object-fit: cover;
-  object-position: center;
+header .intro-text {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
 }
 header .intro-text .name {
   display: block;
   font-family: "Montserrat", "Helvetica Neue", Helvetica, Arial, sans-serif;
   text-transform: uppercase;
   font-weight: 700;
-  font-size: 1.1em;
+  font-size: 1.5em;
+  letter-spacing: 1px;
 }
 header .intro-text .skills {
-  font-size: 2em;
+  font-size: 1.8em;
   font-weight: 300;
+  letter-spacing: 4px;
 }
 @media (min-width: 768px) {
   header .container {
-    padding-top: 130px;
-    padding-bottom: 40px;
-  }
-  header img.img-responsive {
-    width: 180px;
+    padding-top: 170px;
+    padding-bottom: 100px;
   }
   header .intro-text .name {
-    font-size: 1.6em;
+    font-size: 2.6em;
   }
   header .intro-text .skills {
-    font-size: 2.6em;
+    font-size: 2.2em;
   }
 }

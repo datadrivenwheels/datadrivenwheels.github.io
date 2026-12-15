@@ -14,7 +14,7 @@ copyright_year: 2026
 # Optional image in the top-left of the nav bar. Leave empty to show
 # short_name as text instead.
 logo:
-hero_image: /img/hero.webp
+hero_image: /img/hero-vtti.jpg
 
 contact:
   name: Feng Guo

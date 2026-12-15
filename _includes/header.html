@@ -1,9 +1,8 @@
-{%- comment -%}Hero banner: hero image over the lab name and its short name.{%- endcomment -%}
-<header>
+{%- comment -%}Hero banner: full-width VTTI aerial photo (Smart Road) behind the lab name.{%- endcomment -%}
+<header class="hero" style="background-image: linear-gradient(rgba(99, 0, 49, 0.62), rgba(60, 10, 30, 0.74)), url('{{ site.hero_image | relative_url }}');">
     <div class="container">
         <div class="row">
             <div class="col-lg-12">
-                <img class="img-responsive" src="{{ site.hero_image | relative_url }}" alt="">
                 <div class="intro-text">
                     <span class="name">{{ site.lab_name }}</span>
                     <hr class="star-light">
