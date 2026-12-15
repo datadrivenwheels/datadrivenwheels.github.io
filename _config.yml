@@ -29,6 +29,8 @@ projects_per_page: 6
 # Navigation ----------------------------------------------------------------
 # Anchor links into the sections rendered by index.html.
 nav:
+  - title: About
+    url: "#overview"
   - title: News
     url: "#news"
   - title: People
