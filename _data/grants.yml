@@ -24,6 +24,22 @@ ongoing:
     role: "Co-PI"
     years: "2024-2026"
 
+  - title: "Driver Status Risk Assessment using Naturalistic Driving Study Data"
+    sponsor: "Industry sponsor"
+    role: "PI"
+    years: "2022-2027"
+
+  - title: "Evaluating Alcohol-Impaired Driving"
+    sponsor: "Industry sponsor"
+    role: "PI"
+    years: "2023-2027"
+
+  - title: "Synthesis of Artificial Intelligence Training and Validation Methods"
+    sponsor: "National Highway Traffic Safety Administration"
+    role: "PI"
+    years: "2023-2027"
+
+past:
   - title: "Distraction Hotspot Evaluation using Mobile Telematics Data"
     sponsor: "National Surface Transportation Safety Center for Excellence"
     role: "PI"
@@ -33,22 +49,6 @@ ongoing:
     sponsor: "National Surface Transportation Safety Center for Excellence"
     role: "PI"
     years: ""
-
-past:
-  - title: "Driver Status Risk Assessment using Naturalistic Driving Study Data"
-    sponsor: "Industry sponsor"
-    role: "PI"
-    years: "2022-2026"
-
-  - title: "Evaluating Alcohol-Impaired Driving"
-    sponsor: "Industry sponsor"
-    role: "PI"
-    years: "2023-2026"
-
-  - title: "Synthesis of Artificial Intelligence Training and Validation Methods"
-    sponsor: "National Highway Traffic Safety Administration"
-    role: "PI"
-    years: "2023-2024"
 
   - title: "Introductory Research into Artificial Intelligence Uses in ADAS and ADS Technologies"
     sponsor: "National Highway Traffic Safety Administration"
