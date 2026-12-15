@@ -29,7 +29,7 @@ projects_per_page: 6
 nav:
   - title: News
     url: "#news"
-  - title: Projects
+  - title: Research
     url: "#portfolio"
   - title: People
     url: "#about"
