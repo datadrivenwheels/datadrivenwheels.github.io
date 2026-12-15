@@ -36,6 +36,16 @@ current:
     title: "Graduate Research Assistant"
     img: "img/people/lanxin_xiang.jpg"
 
+  - name: "Shea Peters"
+    title: "Graduate Assistant"
+    img: "img/people/shea_peters.jpg"
+    link: "https://www.linkedin.com/in/sheapeters/"
+
+  - name: "Alexander Huang"
+    title: "Graduate Research Assistant"
+    img: "img/people/alexander_huang.jpg"
+    link: "https://www.linkedin.com/in/alexander-z-huang/"
+
 # Past members. Two kinds, both under `past`:
 #   - With an `img`: shown as a photo card, like current members.
 #   - Without an `img`: shown in the Alumni list as
@@ -65,13 +75,9 @@ past:
 
   # Ph.D. alumni ---------------------------------------------------------------
 
-  - name: "Liang Shi"
-    degree: "Ph.D."
-    year: 2024
-    thesis: "Enhanced Feature Representation in Multi-Modal Learning for Driving Safety Assessment"
-    placement: "Virginia Tech Transportation Institute"
-
   - name: "Chen Qian"
+    title: "Ph.D. 2024, now at Dalian University of Technology"
+    img: "img/people/chen_qian.jpg"
     degree: "Ph.D."
     year: 2024
     thesis: "Statistical Learning for Cyber Physical System"
@@ -84,16 +90,22 @@ past:
     placement: "Dalian University of Technology"
 
   - name: "Danni Lu"
+    link: "https://www.linkedin.com/in/danni-vt/"
+    title: "Ph.D. 2021, now Sr. Applied Scientist at Uber"
+    img: "img/people/danni_lu.jpg"
     degree: "Ph.D."
     year: 2021
     thesis: "Representation Learning Based Causal Inference in Observational Studies"
-    placement: "Uber"
+    placement: "Sr. Applied Scientist, Uber"
 
-  - name: "Maggie Mao"
+  - name: "Huiying (Maggie) Mao"
+    link: "https://www.linkedin.com/in/huiying-mao/"
+    title: "Ph.D. 2019, now Data Scientist at eBay"
+    img: "img/people/huiying_mao.jpg"
     degree: "Ph.D."
     year: 2019
     thesis: "Optimal Driver Risk Modeling"
-    placement: "SAMSI; eBay"
+    placement: "Data Scientist, eBay"
 
   - name: "Yi Liu"
     degree: "Ph.D."
@@ -102,6 +114,9 @@ past:
     placement: "Citi Bank"
 
   - name: "Chen Chen"
+    link: "https://www.linkedin.com/in/chen-chen-8b18563b/"
+    title: "Ph.D. 2015, now Data Scientist at Facebook"
+    img: "img/people/chen_chen.jpg"
     degree: "Ph.D."
     year: 2015
     thesis: "Evaluating Time-varying Effect in Single-type and Multi-type Semi-parametric Recurrent Event Models"
@@ -115,13 +130,19 @@ past:
     link: "https://www.engineering.iastate.edu/people/profile/qlijane"
 
   - name: "Youjia Fang"
+    link: "https://www.linkedin.com/in/youjiafang/"
+    title: "Ph.D. 2014, now Staff Data Scientist at Meta"
+    img: "img/people/youjia_fang.jpg"
     degree: "Ph.D."
     year: 2014
     thesis: "Modeling Driving Risk Using Naturalistic Driving Study Data"
-    placement: "Virginia Tech Transportation Institute (2014–2019); Facebook"
+    placement: "Staff Data Scientist, Meta"
 
   - name: "Dengfeng Zhang"
+    link: "https://www.linkedin.com/in/dengfeng-zhang-b21a3816/"
+    title: "Ph.D. 2014, now Senior Engineer at Ping An Technology"
+    img: "img/people/dengfeng_zhang.jpg"
     degree: "Ph.D."
     year: 2014
     thesis: "Latent Class Model in Transportation Study"
-    placement: "Citi Bank (2014–2017); Jingdong Finance (2017–)"
+    placement: "Senior Engineer, Ping An Technology"

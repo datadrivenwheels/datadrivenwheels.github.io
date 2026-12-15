@@ -87,15 +87,15 @@ there are past members, so a lab with only current members reads as one grid.
     </div>
     {%- if past and past != empty %}
     {%- comment -%}
-    Past members with a photo get a card; the rest go in the Alumni list.
+    One Alumni section: members with a photo get a card, the rest follow as a text list.
     {%- endcomment -%}
     {%- assign past_cards = 0 -%}
     {%- assign alumni_count = 0 -%}
     {%- for person in past -%}
       {%- if person.img -%}{%- assign past_cards = past_cards | plus: 1 -%}{%- else -%}{%- assign alumni_count = alumni_count | plus: 1 -%}{%- endif -%}
     {%- endfor -%}
+    <h3 class="people-group">Alumni</h3>
     {%- if past_cards > 0 %}
-    <h3 class="people-group">Past Members</h3>
     <div class="row people-grid">
         {%- for person in past -%}
         {%- if person.img -%}
@@ -105,8 +105,7 @@ there are past members, so a lab with only current members reads as one grid.
     </div>
     {%- endif %}
     {%- if alumni_count > 0 %}
-    <h3 class="people-group">Alumni</h3>
-    <ul class="alumni-list">
+    <ul class="alumni-list{% if past_cards > 0 %} alumni-list--after-cards{% endif %}">
         {%- for person in past -%}
         {%- unless person.img %}
         <li class="alumni">

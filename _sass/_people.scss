@@ -99,6 +99,11 @@ $avatar-size: 180px;
   text-align: left;
 }
 
+// Space between the alumni photo cards and the text list under them.
+.alumni-list--after-cards {
+  margin-top: 50px;
+}
+
 .alumni {
   margin-bottom: 1.1em;
   font-size: 17px;
