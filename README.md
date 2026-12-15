@@ -1,6 +1,6 @@
-# Advanced Statistics and Analytics Lab (ASAL)
+# Statistical Intelligence for Mobility and Safety Lab (SIMS)
 
-Website for the Advanced Statistics and Analytics Lab (ASAL) — <https://datadrivenwheels.github.io>.
+Website for the Statistical Intelligence for Mobility and Safety Lab (SIMS) — <https://datadrivenwheels.github.io>.
 
 A [Jekyll](https://jekyllrb.com/) site built and deployed automatically by
 GitHub Pages on every push to `main`. There is no build step to run yourself.
