@@ -25,14 +25,17 @@ current:
     link: "https://www.vtti.vt.edu/staffdir/bio.php?&pn=120117"
 
   - name: "Youhui Ye"
+    link: "https://www.linkedin.com/in/youhui-ye-7a20731b5/"
     title: "Postdoc Researcher"
     img: "img/people/youhui.jpg"
 
   - name: "David Edwards"
+    link: "https://www.linkedin.com/in/david-edwards-statistics/"
     title: "Research Associate"
     img: "img/people/david_edward.jpg"
 
   - name: "Lanxin Xiang"
+    link: "https://www.linkedin.com/in/lanxin-xiang/"
     title: "Graduate Research Assistant"
     img: "img/people/lanxin_xiang.jpg"
 
@@ -55,6 +58,7 @@ current:
 # Alumni are listed in file order; keep newest first.
 past:
   - name: "Boyu Jiang"
+    link: "https://www.linkedin.com/in/boyu-jiang-03992b195/"
     title: "Ph.D. 2026, now at TORC"
     img: "img/people/boyu_jiang.jpg"
 
@@ -76,6 +80,7 @@ past:
   # Ph.D. alumni ---------------------------------------------------------------
 
   - name: "Chen Qian"
+    link: "https://www.linkedin.com/in/chen-qian-9393731b1/"
     title: "Ph.D. 2024, now at Dalian University of Technology"
     img: "img/people/chen_qian.jpg"
     degree: "Ph.D."
@@ -108,10 +113,11 @@ past:
     placement: "Data Scientist, eBay"
 
   - name: "Yi Liu"
+    link: "https://www.linkedin.com/in/toyiliu/"
     degree: "Ph.D."
     year: 2018
     thesis: "Time-Varying Coefficient Models for Recurrent Events"
-    placement: "Citi Bank"
+    placement: "Senior Data Scientist, Bluecore"
 
   - name: "Chen Chen"
     link: "https://www.linkedin.com/in/chen-chen-8b18563b/"
@@ -123,6 +129,8 @@ past:
     placement: "CSAA Insurance; Facebook"
 
   - name: "Qing Li"
+    title: "Ph.D. 2015, now Associate Professor (tenured), Iowa State University"
+    img: "img/people/qing_li.jpg"
     degree: "Ph.D."
     year: 2015
     thesis: "Recurrent-Event Models for Change-Points Detection"

@@ -14,7 +14,7 @@ A person with no `link` renders the photo without an anchor; a person with no
     {%- else %}
     <img src="{{ include.person.img | relative_url }}" class="img-responsive people" alt="{{ include.person.name }}">
     {%- endif %}
-    <div class="people_name">{{ include.person.name }}</div>
+    <div class="people_name">{% if link %}<a href="{{ link }}">{{ include.person.name }}</a>{% else %}{{ include.person.name }}{% endif %}</div>
     {%- if include.person.title and include.person.title != "" %}
     <div class="people_title">{{ include.person.title }}</div>
     {%- endif %}
