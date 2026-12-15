@@ -45,21 +45,12 @@ nav:
 # Footer social icons -------------------------------------------------------
 # `icon` is a Font Awesome 4 name (fa-<icon>). Set real URLs or delete entries.
 social:
-  - name: Facebook
-    icon: facebook
-    url: "#"
-  - name: Google Plus
-    icon: google-plus
-    url: "#"
-  - name: Twitter
-    icon: twitter
-    url: "#"
-  - name: LinkedIn
-    icon: linkedin
-    url: "#"
-  - name: Dribbble
-    icon: dribbble
-    url: "#"
+  - name: Google Scholar
+    icon: graduation-cap
+    url: "https://scholar.google.com/citations?user=ExNfYH0AAAAJ"
+  - name: GitHub
+    icon: github
+    url: "https://github.com/datadrivenwheels"
 
 # Build --------------------------------------------------------------------
 sass:
