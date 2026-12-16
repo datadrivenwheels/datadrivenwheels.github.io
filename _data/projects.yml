@@ -27,7 +27,8 @@
       url: "https://doi.org/10.1016/j.trc.2024.104794"
 
 - title: "Safety Validation of Automated Driving Systems"
-  thumb: "img/projects/project6.jpg"
+  thumb: "img/projects/natcomm_thumb.jpg"
+  image: "img/projects/natcomm_figure.jpg"
   description: >-
     How do you prove an automated vehicle is safe when serious crashes are
     rare? We develop statistical methods to choose and weight test scenarios so
