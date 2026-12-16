@@ -12,6 +12,7 @@ current:
   - name: "Feng Guo"
     title: "Professor of Statistics, Patricia Caldwell Fellow, and Lead Data Scientist at VTTI"
     img: "img/people/guo.jpeg"
+    cv: "files/Feng_Guo_CV.pdf"
     link: "https://www.stat.vt.edu/people/stat-faculty/guo-feng.html"
 
   - name: "Liang Shi"

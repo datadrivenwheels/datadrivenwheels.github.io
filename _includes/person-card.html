@@ -18,4 +18,7 @@ A person with no `link` renders the photo without an anchor; a person with no
     {%- if include.person.title and include.person.title != "" %}
     <div class="people_title">{{ include.person.title }}</div>
     {%- endif %}
+    {%- if include.person.cv %}
+    <div class="people_cv"><a href="{{ include.person.cv | relative_url }}"><i class="fa fa-file-pdf-o"></i> CV</a></div>
+    {%- endif %}
 </div>
