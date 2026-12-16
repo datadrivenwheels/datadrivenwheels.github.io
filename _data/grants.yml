@@ -34,11 +34,6 @@ ongoing:
     role: "PI"
     years: "2023-2027"
 
-  - title: "Synthesis of Artificial Intelligence Training and Validation Methods"
-    sponsor: "National Highway Traffic Safety Administration"
-    role: "PI"
-    years: "2023-2027"
-
 past:
   - title: "Distraction Hotspot Evaluation using Mobile Telematics Data"
     sponsor: "National Surface Transportation Safety Center for Excellence"
@@ -49,6 +44,11 @@ past:
     sponsor: "National Surface Transportation Safety Center for Excellence"
     role: "PI"
     years: ""
+
+  - title: "Synthesis of Artificial Intelligence Training and Validation Methods"
+    sponsor: "National Highway Traffic Safety Administration"
+    role: "PI"
+    years: "2023-2025"
 
   - title: "Introductory Research into Artificial Intelligence Uses in ADAS and ADS Technologies"
     sponsor: "National Highway Traffic Safety Administration"
